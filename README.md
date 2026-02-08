@@ -19,6 +19,8 @@
 </div>
 
 ## 🦀 Overview
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fcrates.io.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fcrates.io?ref=badge_shield)
+
 
 Welcome to the GitHub repository for [crates.io], the official package registry for the [Rust] programming language.
 
@@ -71,3 +73,6 @@ Licensed under either of these:
 [axum]: https://crates.io/crates/axum
 [diesel]: https://crates.io/crates/diesel
 [Ember.js]: https://emberjs.com/
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fcrates.io.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fcrates.io?ref=badge_large)
